@@ -1,0 +1,30 @@
+{
+  "n_train": 120000,
+  "n_test": 30000,
+  "model5": {
+    "kNN": {
+      "accuracy": 0.9773333333333334,
+      "new_sensor": 0.894
+    },
+    "SVM": {
+      "accuracy": 0.9784,
+      "new_sensor": 0.8999
+    },
+    "RBF-мережа": {
+      "accuracy": 0.9717333333333333,
+      "new_sensor": 0.8789333333333333
+    },
+    "MLP": {
+      "accuracy": 0.9789,
+      "new_sensor": 0.9137666666666666
+    }
+  },
+  "n_params": {
+    "kNN": 600000,
+    "SVM": 52254,
+    "RBF-мережа": 132,
+    "MLP": 148
+  },
+  "svm_support_vectors": 7464,
+  "runtime_min": 55
+}
